@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-11-29T19:31:48.576914Z",
+  "verified_at": "2026-11-29T19:41:28.363923Z",
   "week_start": "2026-11-30",
   "available_count": 10,
   "courses": [
@@ -12,7 +12,7 @@
       "time": "09:00",
       "title": "Einsteiger Functional",
       "capacity": 10,
-      "used": 6,
+      "used": 5,
       "status": "bookable"
     },
     {
