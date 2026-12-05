@@ -550,7 +550,200 @@
       "notified": true
     },
     "2026-12-07": {
-      "known": {},
+      "known": {
+        "74975490": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975490",
+            "day": "2026-12-07",
+            "time": "09:00",
+            "title": "Einsteiger Functional",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975492": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975492",
+            "day": "2026-12-07",
+            "time": "17:30",
+            "title": "Line Dance",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975494": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975494",
+            "day": "2026-12-07",
+            "time": "19:00",
+            "title": "Functional Fitness",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975496": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975496",
+            "day": "2026-12-08",
+            "time": "18:00",
+            "title": "Jumping Fitness",
+            "capacity": 11,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975550": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975550",
+            "day": "2026-12-08",
+            "time": "19:15",
+            "title": "TRX",
+            "capacity": 9,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975552": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975552",
+            "day": "2026-12-09",
+            "time": "18:00",
+            "title": "Functional Fitness",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975606": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975606",
+            "day": "2026-12-10",
+            "time": "08:30",
+            "title": "Jumping Fitness",
+            "capacity": 11,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975608": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975608",
+            "day": "2026-12-10",
+            "time": "09:45",
+            "title": "TRX",
+            "capacity": 9,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975617": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975617",
+            "day": "2026-12-10",
+            "time": "18:00",
+            "title": "Jumping Fitness",
+            "capacity": 11,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975620": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975620",
+            "day": "2026-12-10",
+            "time": "19:15",
+            "title": "TRX",
+            "capacity": 9,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975674": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975674",
+            "day": "2026-12-11",
+            "time": "15:45",
+            "title": "Pilates",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        },
+        "74975676": {
+          "candidate": true,
+          "candidate_checked": true,
+          "ever_full": false,
+          "streak": 1,
+          "confirmed_at": "2026-12-05T18:21:31.550870+01:00",
+          "course": {
+            "slot_id": "74975676",
+            "day": "2026-12-11",
+            "time": "16:30",
+            "title": "Functional Fitness",
+            "capacity": 10,
+            "used": 0,
+            "status": "bookable"
+          }
+        }
+      },
       "notified": false
     }
   },
@@ -561,5 +754,5 @@
       "detected_at": "2026-11-28T12:11:18.085783Z"
     }
   },
-  "last_success": "2026-12-05T18:11:24.753938+01:00"
+  "last_success": "2026-12-05T18:21:31.550870+01:00"
 }
