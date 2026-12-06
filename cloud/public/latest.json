@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-06T05:51:27.687609Z",
+  "verified_at": "2026-12-06T06:01:29.028364Z",
   "week_start": "2026-12-07",
   "available_count": 12,
   "courses": [
@@ -57,7 +57,7 @@
       "time": "18:00",
       "title": "Functional Fitness",
       "capacity": 10,
-      "used": 3,
+      "used": 4,
       "status": "bookable"
     },
     {
@@ -84,7 +84,7 @@
       "time": "18:00",
       "title": "Jumping Fitness",
       "capacity": 11,
-      "used": 2,
+      "used": 3,
       "status": "bookable"
     },
     {
@@ -93,7 +93,7 @@
       "time": "19:15",
       "title": "TRX",
       "capacity": 9,
-      "used": 4,
+      "used": 5,
       "status": "bookable"
     },
     {
@@ -102,7 +102,7 @@
       "time": "15:45",
       "title": "Pilates",
       "capacity": 10,
-      "used": 1,
+      "used": 2,
       "status": "bookable"
     },
     {
@@ -111,7 +111,7 @@
       "time": "16:30",
       "title": "Functional Fitness",
       "capacity": 10,
-      "used": 2,
+      "used": 3,
       "status": "bookable"
     }
   ],
