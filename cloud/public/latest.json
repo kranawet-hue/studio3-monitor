@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-06T15:41:05.984178Z",
+  "verified_at": "2026-12-06T15:51:05.001071Z",
   "week_start": "2026-12-07",
   "available_count": 12,
   "courses": [
@@ -12,7 +12,7 @@
       "time": "09:00",
       "title": "Einsteiger Functional",
       "capacity": 10,
-      "used": 6,
+      "used": 7,
       "status": "bookable"
     },
     {
@@ -102,7 +102,7 @@
       "time": "15:45",
       "title": "Pilates",
       "capacity": 10,
-      "used": 4,
+      "used": 5,
       "status": "bookable"
     },
     {
