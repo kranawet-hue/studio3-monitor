@@ -2,197 +2,88 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-06T22:51:20.892376Z",
-  "week_start": "2026-12-07",
-  "available_count": 12,
-  "courses": [
-    {
-      "slot_id": "74975490",
-      "day": "2026-12-07",
-      "time": "09:00",
-      "title": "Einsteiger Functional",
-      "capacity": 10,
-      "used": 7,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975492",
-      "day": "2026-12-07",
-      "time": "17:30",
-      "title": "Line Dance",
-      "capacity": 10,
-      "used": 5,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975494",
-      "day": "2026-12-07",
-      "time": "19:00",
-      "title": "Functional Fitness",
-      "capacity": 10,
-      "used": 3,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975496",
-      "day": "2026-12-08",
-      "time": "18:00",
-      "title": "Jumping Fitness",
-      "capacity": 11,
-      "used": 1,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975550",
-      "day": "2026-12-08",
-      "time": "19:15",
-      "title": "TRX",
-      "capacity": 9,
-      "used": 4,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975552",
-      "day": "2026-12-09",
-      "time": "18:00",
-      "title": "Functional Fitness",
-      "capacity": 10,
-      "used": 7,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975606",
-      "day": "2026-12-10",
-      "time": "08:30",
-      "title": "Jumping Fitness",
-      "capacity": 11,
-      "used": 1,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975608",
-      "day": "2026-12-10",
-      "time": "09:45",
-      "title": "TRX",
-      "capacity": 9,
-      "used": 1,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975617",
-      "day": "2026-12-10",
-      "time": "18:00",
-      "title": "Jumping Fitness",
-      "capacity": 11,
-      "used": 4,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975620",
-      "day": "2026-12-10",
-      "time": "19:15",
-      "title": "TRX",
-      "capacity": 9,
-      "used": 7,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975674",
-      "day": "2026-12-11",
-      "time": "15:45",
-      "title": "Pilates",
-      "capacity": 10,
-      "used": 5,
-      "status": "bookable"
-    },
-    {
-      "slot_id": "74975676",
-      "day": "2026-12-11",
-      "time": "16:30",
-      "title": "Functional Fitness",
-      "capacity": 10,
-      "used": 3,
-      "status": "bookable"
-    }
-  ],
+  "verified_at": "2026-12-06T23:01:20.335949Z",
+  "week_start": "2026-12-14",
+  "available_count": 0,
+  "courses": [],
   "current_week": {
-    "week_start": "2026-11-30",
+    "week_start": "2026-12-07",
     "courses": [
       {
-        "slot_id": "74859375",
-        "day": "2026-11-30",
+        "slot_id": "74975490",
+        "day": "2026-12-07",
         "time": "09:00",
         "title": "Einsteiger Functional",
         "capacity": 10,
-        "used": 5,
+        "used": 7,
         "status": "unknown"
       },
       {
-        "slot_id": "74859376",
-        "day": "2026-11-30",
+        "slot_id": "74975492",
+        "day": "2026-12-07",
         "time": "17:30",
         "title": "Line Dance",
         "capacity": 10,
-        "used": 4,
-        "status": "unknown"
-      },
-      {
-        "slot_id": "74859378",
-        "day": "2026-11-30",
-        "time": "19:00",
-        "title": "Functional Fitness",
-        "capacity": 10,
         "used": 5,
         "status": "unknown"
       },
       {
-        "slot_id": "74859380",
-        "day": "2026-12-01",
-        "time": "18:00",
-        "title": "Jumping Fitness",
-        "capacity": 11,
-        "used": 6,
-        "status": "unknown"
-      },
-      {
-        "slot_id": "74859381",
-        "day": "2026-12-01",
-        "time": "19:15",
-        "title": "TRX",
-        "capacity": 9,
-        "used": 8,
-        "status": "unknown"
-      },
-      {
-        "slot_id": "74859383",
-        "day": "2026-12-02",
-        "time": "18:00",
+        "slot_id": "74975494",
+        "day": "2026-12-07",
+        "time": "19:00",
         "title": "Functional Fitness",
         "capacity": 10,
-        "used": 11,
-        "status": "unknown"
-      },
-      {
-        "slot_id": "74859384",
-        "day": "2026-12-03",
-        "time": "08:30",
-        "title": "Jumping Fitness",
-        "capacity": 11,
-        "used": 6,
-        "status": "unknown"
-      },
-      {
-        "slot_id": "74859385",
-        "day": "2026-12-03",
-        "time": "09:45",
-        "title": "TRX",
-        "capacity": 9,
         "used": 3,
         "status": "unknown"
       },
       {
-        "slot_id": "74859386",
-        "day": "2026-12-03",
+        "slot_id": "74975496",
+        "day": "2026-12-08",
+        "time": "18:00",
+        "title": "Jumping Fitness",
+        "capacity": 11,
+        "used": 1,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975550",
+        "day": "2026-12-08",
+        "time": "19:15",
+        "title": "TRX",
+        "capacity": 9,
+        "used": 4,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975552",
+        "day": "2026-12-09",
+        "time": "18:00",
+        "title": "Functional Fitness",
+        "capacity": 10,
+        "used": 7,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975606",
+        "day": "2026-12-10",
+        "time": "08:30",
+        "title": "Jumping Fitness",
+        "capacity": 11,
+        "used": 1,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975608",
+        "day": "2026-12-10",
+        "time": "09:45",
+        "title": "TRX",
+        "capacity": 9,
+        "used": 1,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975617",
+        "day": "2026-12-10",
         "time": "18:00",
         "title": "Jumping Fitness",
         "capacity": 11,
@@ -200,17 +91,26 @@
         "status": "unknown"
       },
       {
-        "slot_id": "74859387",
-        "day": "2026-12-03",
+        "slot_id": "74975620",
+        "day": "2026-12-10",
         "time": "19:15",
         "title": "TRX",
         "capacity": 9,
-        "used": 6,
+        "used": 7,
         "status": "unknown"
       },
       {
-        "slot_id": "74859388",
-        "day": "2026-12-04",
+        "slot_id": "74975674",
+        "day": "2026-12-11",
+        "time": "15:45",
+        "title": "Pilates",
+        "capacity": 10,
+        "used": 5,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "74975676",
+        "day": "2026-12-11",
         "time": "16:30",
         "title": "Functional Fitness",
         "capacity": 10,
