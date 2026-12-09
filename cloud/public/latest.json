@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-09T09:01:50.436653Z",
+  "verified_at": "2026-12-09T09:11:31.854540Z",
   "week_start": "2026-12-14",
   "available_count": 0,
   "courses": [],
@@ -60,7 +60,7 @@
         "time": "18:00",
         "title": "Functional Fitness",
         "capacity": 10,
-        "used": 9,
+        "used": 11,
         "status": "unknown"
       },
       {
