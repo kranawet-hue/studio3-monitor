@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-09T18:51:06.311763Z",
+  "verified_at": "2026-12-09T19:02:19.559260Z",
   "week_start": "2026-12-14",
   "available_count": 0,
   "courses": [],
@@ -96,7 +96,7 @@
         "time": "19:15",
         "title": "TRX",
         "capacity": 9,
-        "used": 11,
+        "used": 10,
         "status": "unknown"
       },
       {
