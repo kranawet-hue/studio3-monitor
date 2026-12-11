@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-11T12:01:23.871687Z",
+  "verified_at": "2026-12-11T12:11:04.579760Z",
   "week_start": "2026-12-14",
   "available_count": 0,
   "courses": [],
@@ -105,7 +105,7 @@
         "time": "15:45",
         "title": "Pilates",
         "capacity": 10,
-        "used": 2,
+        "used": 3,
         "status": "unknown"
       },
       {
