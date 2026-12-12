@@ -2,9 +2,9 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-12T14:51:27.437556Z",
+  "verified_at": "2026-12-12T15:01:44.605154Z",
   "week_start": "2026-12-14",
-  "available_count": 9,
+  "available_count": 12,
   "courses": [
     {
       "slot_id": "75109529",
@@ -29,6 +29,15 @@
       "day": "2026-12-14",
       "time": "19:00",
       "title": "Functional Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75109545",
+      "day": "2026-12-15",
+      "time": "18:00",
+      "title": "Jumping Fitness",
       "capacity": 10,
       "used": 0,
       "status": "bookable"
@@ -84,6 +93,24 @@
       "time": "19:15",
       "title": "TRX",
       "capacity": 9,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75109539",
+      "day": "2026-12-18",
+      "time": "15:45",
+      "title": "Pilates",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75109541",
+      "day": "2026-12-18",
+      "time": "16:30",
+      "title": "Functional Fitness",
+      "capacity": 10,
       "used": 0,
       "status": "bookable"
     }
@@ -211,6 +238,11 @@
       "id": "release:2026-12-07",
       "week_start": "2026-12-07",
       "detected_at": "2026-12-05T17:31:35.740096Z"
+    },
+    {
+      "id": "release:2026-12-14",
+      "week_start": "2026-12-14",
+      "detected_at": "2026-12-12T15:01:44.605154Z"
     }
   ]
 }
