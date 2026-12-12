@@ -752,8 +752,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109529",
             "day": "2026-12-14",
@@ -768,8 +768,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109530",
             "day": "2026-12-14",
@@ -784,8 +784,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109531",
             "day": "2026-12-14",
@@ -800,8 +800,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109533",
             "day": "2026-12-15",
@@ -816,8 +816,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109534",
             "day": "2026-12-16",
@@ -832,8 +832,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109535",
             "day": "2026-12-17",
@@ -848,8 +848,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109536",
             "day": "2026-12-17",
@@ -864,8 +864,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109537",
             "day": "2026-12-17",
@@ -880,8 +880,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 12,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 13,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109538",
             "day": "2026-12-17",
@@ -896,8 +896,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 11,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 12,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109545",
             "day": "2026-12-15",
@@ -912,8 +912,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 11,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 12,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109539",
             "day": "2026-12-18",
@@ -928,8 +928,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 11,
-          "confirmed_at": "2026-12-12T17:41:25.440449+01:00",
+          "streak": 12,
+          "confirmed_at": "2026-12-12T17:51:02.888430+01:00",
           "course": {
             "slot_id": "75109541",
             "day": "2026-12-18",
@@ -961,5 +961,5 @@
       "detected_at": "2026-12-12T15:01:44.605154Z"
     }
   },
-  "last_success": "2026-12-12T17:41:25.440449+01:00"
+  "last_success": "2026-12-12T17:51:02.888430+01:00"
 }
