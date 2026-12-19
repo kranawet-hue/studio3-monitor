@@ -2,10 +2,65 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-19T18:21:00.783130Z",
+  "verified_at": "2026-12-19T18:31:38.177116Z",
   "week_start": "2026-12-21",
-  "available_count": 0,
-  "courses": [],
+  "available_count": 6,
+  "courses": [
+    {
+      "slot_id": "75224513",
+      "day": "2026-12-21",
+      "time": "09:00",
+      "title": "Einsteiger Functional",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75224514",
+      "day": "2026-12-21",
+      "time": "17:30",
+      "title": "Line Dance",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75224528",
+      "day": "2026-12-21",
+      "time": "19:00",
+      "title": "Functional Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75224537",
+      "day": "2026-12-22",
+      "time": "18:00",
+      "title": "Jumping Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75224538",
+      "day": "2026-12-22",
+      "time": "19:15",
+      "title": "TRX",
+      "capacity": 9,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75224539",
+      "day": "2026-12-23",
+      "time": "18:00",
+      "title": "Functional Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    }
+  ],
   "current_week": {
     "week_start": "2026-12-14",
     "courses": [
