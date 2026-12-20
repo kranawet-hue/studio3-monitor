@@ -949,8 +949,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "streak": 95,
+          "confirmed_at": "2026-12-20T10:41:25.284241+01:00",
           "course": {
             "slot_id": "75224513",
             "day": "2026-12-21",
@@ -965,8 +965,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "streak": 95,
+          "confirmed_at": "2026-12-20T10:41:25.284241+01:00",
           "course": {
             "slot_id": "75224514",
             "day": "2026-12-21",
@@ -981,8 +981,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "streak": 95,
+          "confirmed_at": "2026-12-20T10:41:25.284241+01:00",
           "course": {
             "slot_id": "75224528",
             "day": "2026-12-21",
@@ -997,8 +997,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "streak": 95,
+          "confirmed_at": "2026-12-20T10:41:25.284241+01:00",
           "course": {
             "slot_id": "75224537",
             "day": "2026-12-22",
@@ -1012,25 +1012,25 @@
         "75224538": {
           "candidate": true,
           "candidate_checked": true,
-          "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "ever_full": true,
+          "streak": 0,
+          "confirmed_at": null,
           "course": {
             "slot_id": "75224538",
             "day": "2026-12-22",
             "time": "19:15",
             "title": "TRX",
             "capacity": 9,
-            "used": 8,
-            "status": "bookable"
+            "used": 9,
+            "status": "full"
           }
         },
         "75224539": {
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 94,
-          "confirmed_at": "2026-12-20T10:31:44.578711+01:00",
+          "streak": 95,
+          "confirmed_at": "2026-12-20T10:41:25.284241+01:00",
           "course": {
             "slot_id": "75224539",
             "day": "2026-12-23",
@@ -1067,5 +1067,5 @@
       "detected_at": "2026-12-19T18:40:57.457140Z"
     }
   },
-  "last_success": "2026-12-20T10:31:44.578711+01:00"
+  "last_success": "2026-12-20T10:41:25.284241+01:00"
 }
