@@ -2,10 +2,83 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-26T13:41:25.637178Z",
+  "verified_at": "2026-12-26T13:47:21.046058Z",
   "week_start": "2026-12-28",
-  "available_count": 0,
-  "courses": [],
+  "available_count": 8,
+  "courses": [
+    {
+      "slot_id": "75318535",
+      "day": "2026-12-28",
+      "time": "09:00",
+      "title": "Einsteiger Functional",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318536",
+      "day": "2026-12-28",
+      "time": "17:30",
+      "title": "Line Dance",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318537",
+      "day": "2026-12-28",
+      "time": "19:00",
+      "title": "Functional Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318538",
+      "day": "2026-12-29",
+      "time": "18:00",
+      "title": "Jumping Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318556",
+      "day": "2026-12-29",
+      "time": "19:15",
+      "title": "TRX",
+      "capacity": 9,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318557",
+      "day": "2026-12-30",
+      "time": "18:00",
+      "title": "Functional Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318558",
+      "day": "2026-12-31",
+      "time": "08:30",
+      "title": "Jumping Fitness",
+      "capacity": 10,
+      "used": 0,
+      "status": "bookable"
+    },
+    {
+      "slot_id": "75318559",
+      "day": "2026-12-31",
+      "time": "09:45",
+      "title": "TRX",
+      "capacity": 9,
+      "used": 0,
+      "status": "bookable"
+    }
+  ],
   "current_week": {
     "week_start": "2026-12-21",
     "courses": [
@@ -61,6 +134,15 @@
         "title": "Functional Fitness",
         "capacity": 10,
         "used": 7,
+        "status": "unknown"
+      },
+      {
+        "slot_id": "75318560",
+        "day": "2026-12-24",
+        "time": "09:45",
+        "title": "TRX",
+        "capacity": 9,
+        "used": 0,
         "status": "unknown"
       }
     ]
