@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-27T07:51:27.724559Z",
+  "verified_at": "2026-12-27T08:01:53.607513Z",
   "week_start": "2026-12-28",
   "available_count": 8,
   "courses": [
@@ -21,7 +21,7 @@
       "time": "17:30",
       "title": "Line Dance",
       "capacity": 10,
-      "used": 2,
+      "used": 3,
       "status": "bookable"
     },
     {
@@ -39,7 +39,7 @@
       "time": "18:00",
       "title": "Jumping Fitness",
       "capacity": 10,
-      "used": 3,
+      "used": 4,
       "status": "bookable"
     },
     {
@@ -48,7 +48,7 @@
       "time": "19:15",
       "title": "TRX",
       "capacity": 9,
-      "used": 7,
+      "used": 8,
       "status": "bookable"
     },
     {
@@ -75,7 +75,7 @@
       "time": "08:30",
       "title": "Jumping Fitness",
       "capacity": 10,
-      "used": 4,
+      "used": 5,
       "status": "bookable"
     },
     {
@@ -84,7 +84,7 @@
       "time": "09:45",
       "title": "TRX",
       "capacity": 9,
-      "used": 11,
+      "used": 12,
       "status": "full"
     }
   ],

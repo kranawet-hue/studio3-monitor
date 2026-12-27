@@ -880,8 +880,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318535",
             "day": "2026-12-28",
@@ -896,15 +896,15 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318536",
             "day": "2026-12-28",
             "time": "17:30",
             "title": "Line Dance",
             "capacity": 10,
-            "used": 2,
+            "used": 3,
             "status": "bookable"
           }
         },
@@ -912,8 +912,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318537",
             "day": "2026-12-28",
@@ -928,15 +928,15 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318538",
             "day": "2026-12-29",
             "time": "18:00",
             "title": "Jumping Fitness",
             "capacity": 10,
-            "used": 3,
+            "used": 4,
             "status": "bookable"
           }
         },
@@ -944,15 +944,15 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318556",
             "day": "2026-12-29",
             "time": "19:15",
             "title": "TRX",
             "capacity": 9,
-            "used": 7,
+            "used": 8,
             "status": "bookable"
           }
         },
@@ -960,8 +960,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318557",
             "day": "2026-12-30",
@@ -976,15 +976,15 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 113,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 114,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75318558",
             "day": "2026-12-31",
             "time": "08:30",
             "title": "Jumping Fitness",
             "capacity": 10,
-            "used": 4,
+            "used": 5,
             "status": "bookable"
           }
         },
@@ -1000,7 +1000,7 @@
             "time": "09:45",
             "title": "TRX",
             "capacity": 9,
-            "used": 11,
+            "used": 12,
             "status": "full"
           }
         },
@@ -1008,8 +1008,8 @@
           "candidate": true,
           "candidate_checked": true,
           "ever_full": false,
-          "streak": 2,
-          "confirmed_at": "2026-12-27T08:51:27.724559+01:00",
+          "streak": 3,
+          "confirmed_at": "2026-12-27T09:01:53.607513+01:00",
           "course": {
             "slot_id": "75321986",
             "day": "2026-12-30",
@@ -1051,5 +1051,5 @@
       "detected_at": "2026-12-26T13:51:21.899446Z"
     }
   },
-  "last_success": "2026-12-27T08:51:27.724559+01:00"
+  "last_success": "2026-12-27T09:01:53.607513+01:00"
 }
