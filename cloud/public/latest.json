@@ -2,7 +2,7 @@
   "version": 2,
   "status": "verified",
   "source": "https://www.supersaas.de/schedule/Jumping_JAG/Studio_3_Kursplan",
-  "verified_at": "2026-12-30T06:57:26.718496Z",
+  "verified_at": "2026-12-30T14:55:02.494948Z",
   "week_start": "2027-01-04",
   "available_count": 0,
   "courses": [],
@@ -78,7 +78,7 @@
         "time": "08:30",
         "title": "Jumping Fitness",
         "capacity": 10,
-        "used": 6,
+        "used": 8,
         "status": "unknown"
       },
       {
